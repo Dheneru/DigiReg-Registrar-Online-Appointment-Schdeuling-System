@@ -1,0 +1,36 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+build/
+**/build/
+.gradle/
+**/.gradle/
+out/
+**/out/
+
+# Logs and uploads
+logs/
+uploads/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Android / Java
+*.iml
+local.properties
+
+# Misc
+coverage/

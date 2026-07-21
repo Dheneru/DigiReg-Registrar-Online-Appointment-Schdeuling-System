@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary: Dark Navy Blue (matches web #1e3a8a) -->
+    <color name="primary_dark_green">#1E3A8A</color>
+    <color name="primary_dark_green_light">#2563EB</color>
+    <color name="primary_dark_green_dark">#1E40AF</color>
+
+    <!-- Secondary Accent: White -->
+    <color name="secondary_dark_gold">#FFFFFF</color>
+    <color name="secondary_dark_gold_light">#FFFFFF</color>
+    <color name="secondary_dark_gold_dark">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="background_cream">#F1F5F9</color>
+    <color name="background_light">#E2E8F0</color>
+    <color name="surface_white">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_green_light">#EFF6FF</color>
+    <color name="accent_gold_light">#FFFFFF</color>
+
+    <!-- Legacy compatibility -->
+    <color name="primary_green">#1E3A8A</color>
+    <color name="primary_green_dark">#1E40AF</color>
+    <color name="segment_background">#F1F5F9</color>
+    <color name="segment_selected">#1E3A8A</color>
+    <color name="segment_unselected_text">#475569</color>
+
+    <!-- Status colors (matches web) -->
+    <color name="status_approved">#2563EB</color>
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_ready">#10B981</color>
+    <color name="status_rejected">#EF4444</color>
+    <color name="status_completed">#8B5CF6</color>
+
+    <!-- Error and Success -->
+    <color name="error_red">#EF4444</color>
+    <color name="success_green">#10B981</color>
+
+    <!-- Stat card accent colors -->
+    <color name="stat_blue">#3B82F6</color>
+    <color name="stat_amber">#F59E0B</color>
+    <color name="stat_green">#10B981</color>
+    <color name="stat_purple">#8B5CF6</color>
+
+    <!-- Divider and borders -->
+    <color name="divider_light">#E2E8F0</color>
+    <color name="border_gold">#FFFFFF</color>
+</resources>

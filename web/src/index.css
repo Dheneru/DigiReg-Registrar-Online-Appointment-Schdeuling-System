@@ -1,0 +1,78 @@
+
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  background-color: #f0f2f5; 
+  color: #1a1a1a; 
+}
+
+*, *::before, *::after {
+  box-sizing: border-box !important;
+  border-width: 0 !important;
+  border-style: none !important;
+}
+
+input, 
+select, 
+textarea, 
+button {
+  all: unset; 
+  display: block; 
+  width: 100%;
+  box-sizing: border-box !important;
+}
+
+/* Global focus rule: keep background transparent so dark mode inputs don't turn white */
+input:focus, select:focus, textarea:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.08) !important;
+  background-color: transparent !important;
+}
+
+/* 3. INPUT STYLES (Restored) */
+input {
+  background-color: #f8fafc !important; 
+  padding: 12px 15px !important;
+  border-radius: 12px !important;
+  font-size: 14px !important;
+  color: #1a1a1a !important;
+  margin-bottom: 5px;
+}
+
+button[type="submit"], .submit-btn {
+  background-color: #3b82f6 !important; /* Forces the blue back */
+  color: white !important;             /* Forces white text */
+  padding: 16px !important;           /* Forces height back */
+  border-radius: 12px !important;
+  font-weight: bold !important;
+  text-align: center !important;       /* FIXES LEFT ALIGNMENT */
+  cursor: pointer !important;
+  margin-top: 10px !important;
+  text-align: center;
+}
+
+button[type="submit"]:hover {
+  background-color: #2563eb !important;
+}
+
+/* 5. Fix for Chrome Autofill */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #f8fafc inset !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+@keyframes fadeScaleIn {
+  from { transform: scale(0.93); opacity: 0; }
+  to   { transform: scale(1);    opacity: 1; }
+}
