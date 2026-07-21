@@ -21,31 +21,26 @@ A full-stack appointment scheduling and credential-request system built for univ
 - Gmail/SMTP account
 
 ### 1. Setup Database
-\\\ash
 cd database
 psql -U postgres -f registrar_system_pg.sql
-\\\
 
 ### 2. Configure & Run API
-\\\ash
 cd api
 npm install
 cp .env.example .env
+
 # Edit .env with your PG and SMTP credentials
 npm run dev
 # API runs on http://localhost:3000
-\\\
 
 ### 3. Start Web Frontend
-\\\ash
 cd ../web
 npm install
 npm run dev
 # Frontend runs on http://localhost:5173
-\\\
 
 ### 4. Android App
-Open \ndroid/\ folder in Android Studio and run.
+Open \android/\ folder in Android Studio and run.
 
 ##  Key API Endpoints
 
@@ -62,7 +57,6 @@ Routes check headers:
 
 ##  Environment Variables
 
-\\\
 PG_HOST=localhost
 PG_PORT=5432
 PG_USER=postgres
@@ -75,35 +69,29 @@ SMTP_SECURE=true
 SMTP_USER=your-email@gmail.com
 SMTP_PASS=your-app-password
 SMTP_FROM=DigiReg <noreply@example.com>
-\\\
 
 ##  Database
 
 Core tables:
 - \users\  Accounts (admin, registrar, student, guest)
-- \ppointments\  Credential requests with payment/status tracking
+- \appointments\  Credential requests with payment/status tracking
 - \documents\  Document types and requirements
-- \
-otifications\  User notifications
-- \udit_logs\  System action history
+- \notifications\  User notifications
+- \audit_logs\  System action history
 - \system_settings\  Configuration
 
 ##  Deployment
 
 Production:
-\\\ash
 # API
 npm run start
 
 # Web (build)
 npm run build
 npm run preview
-\\\
 
 ##  License
 
 Educational/institutional use. Add a license before public deployment (MIT, Apache 2.0, or custom).
-
 ---
-
 **DigiReg**  Making registrar processes digital and transparent.
